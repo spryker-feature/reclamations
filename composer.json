@@ -8,11 +8,11 @@
     "require": {
         "php": ">=8.2",
         "spryker/sales-reclamation": "^1.2.0",
-        "spryker/sales-reclamation-gui": "^1.7.0"
+        "spryker/sales-reclamation-gui": "^2.0.0"
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "202507.x-dev"
+            "dev-master": "202510.x-dev"
         }
     }
 }
